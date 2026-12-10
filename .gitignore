@@ -1,0 +1,28 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# python build/test artifacts
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# node (none in use yet, but keep out if added)
+node_modules/
+
+# OS cruft
+.DS_Store
+
+# large/regenerable assets (not ours to submit; re-fetched or re-rendered locally)
+data_pack/
+brand_kit/
+.fonts/
+.preview_cache/
+exports/

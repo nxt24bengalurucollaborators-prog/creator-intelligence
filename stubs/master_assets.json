@@ -1,0 +1,489 @@
+{
+ "campaign_id": "CMP-2027-HV01",
+ "source": "Built from the brand kit masters (05_Master_Campaign): text and timings read from the videos and statics",
+ "assets": [
+  {
+   "asset_id": "A01",
+   "type": "video",
+   "format": "9:16",
+   "duration": 15.0,
+   "language": "en",
+   "media": "05_Master_Campaign/solvane_master_motion_15s.mp4",
+   "fields": {
+    "hook": "Sensitive skin that still feels thirsty?",
+    "headline": "Sensitive skin that still feels thirsty?",
+    "cta": "Shop now",
+    "caption": "Meet HydraVeil™ Serum: fragrance-free hydration for sensitive skin, with 2% niacinamide.",
+    "vo_lines": [
+     "My skin is sensitive, but it still feels tight and thirsty.",
+     "HydraVeil™ Serum with 2% niacinamide.",
+     "Up to 72-hour hydration.",
+     "Dermatologist tested. Fragrance-free.",
+     "Hydration you can see."
+    ]
+   },
+   "on_screen": [
+    {
+     "text": "Sensitive skin that still feels thirsty?",
+     "start": 0.5,
+     "end": 2.5,
+     "role": "headline"
+    },
+    {
+     "text": "HydraVeil™ Serum with 2% niacinamide",
+     "start": 3.0,
+     "end": 6.0,
+     "role": "product"
+    },
+    {
+     "text": "Up to 72-hour hydration*",
+     "start": 6.5,
+     "end": 9.5,
+     "role": "claim",
+     "claim_id": "C01"
+    },
+    {
+     "text": "*Instrumental test, 32 participants, 2026.",
+     "start": 6.5,
+     "end": 9.5,
+     "role": "qualifier",
+     "claim_id": "C01"
+    },
+    {
+     "text": "Dermatologist tested",
+     "start": 9.5,
+     "end": 12.5,
+     "role": "chip",
+     "claim_id": "C02"
+    },
+    {
+     "text": "Fragrance-free",
+     "start": 10.0,
+     "end": 12.5,
+     "role": "chip",
+     "claim_id": "C03"
+    },
+    {
+     "text": "Vegan formula",
+     "start": 10.0,
+     "end": 12.5,
+     "role": "chip",
+     "claim_id": "C05"
+    },
+    {
+     "text": "SOLVANE",
+     "start": 13.0,
+     "end": 15.0,
+     "role": "endcard"
+    },
+    {
+     "text": "Hydration you can see.",
+     "start": 13.0,
+     "end": 15.0,
+     "role": "tagline"
+    },
+    {
+     "text": "Shop now",
+     "start": 13.0,
+     "end": 15.0,
+     "role": "cta"
+    }
+   ],
+   "claims_used": [
+    "C01",
+    "C02",
+    "C03",
+    "C05",
+    "C06"
+   ]
+  },
+  {
+   "asset_id": "A03",
+   "type": "video",
+   "format": "9:16",
+   "duration": 6.0,
+   "language": "en",
+   "media": "05_Master_Campaign/solvane_master_motion_6s.mp4",
+   "fields": {
+    "hook": "HydraVeil™ Serum",
+    "headline": "HydraVeil™ Serum",
+    "cta": "",
+    "caption": "HydraVeil™ Serum. Up to 72-hour hydration.",
+    "vo_lines": []
+   },
+   "on_screen": [
+    {
+     "text": "HydraVeil™ Serum with 2% niacinamide",
+     "start": 0.5,
+     "end": 3.0,
+     "role": "product"
+    },
+    {
+     "text": "Up to 72-hour hydration*",
+     "start": 0.5,
+     "end": 3.0,
+     "role": "claim",
+     "claim_id": "C01"
+    },
+    {
+     "text": "*Instrumental test, 32 participants, 2026.",
+     "start": 0.5,
+     "end": 3.0,
+     "role": "qualifier",
+     "claim_id": "C01"
+    },
+    {
+     "text": "Dermatologist tested",
+     "start": 3.0,
+     "end": 4.5,
+     "role": "chip",
+     "claim_id": "C02"
+    },
+    {
+     "text": "SOLVANE",
+     "start": 4.5,
+     "end": 6.0,
+     "role": "endcard"
+    },
+    {
+     "text": "Hydration you can see.",
+     "start": 4.5,
+     "end": 6.0,
+     "role": "tagline"
+    }
+   ],
+   "claims_used": [
+    "C01",
+    "C02",
+    "C06"
+   ]
+  },
+  {
+   "asset_id": "A02",
+   "type": "script",
+   "format": "30s script",
+   "duration": null,
+   "language": "en",
+   "media": null,
+   "source": "CONSTRUCTED from approved A01 copy: the A02 master script is not in the brand kit; replace with campaign/approved_assets/master_assets.json",
+   "fields": {
+    "hook": "Sensitive skin that still feels thirsty?",
+    "headline": "Sensitive skin that still feels thirsty?",
+    "cta": "Shop now",
+    "caption": "Meet HydraVeil™ Serum.",
+    "vo_lines": [
+     "My skin is sensitive, but it still feels tight and thirsty.",
+     "Most hydrating products irritate it.",
+     "HydraVeil™ Serum, with 2% niacinamide.",
+     "Up to 72-hour hydration.",
+     "Dermatologist tested. Fragrance-free.",
+     "Suitable for sensitive skin.",
+     "Hydration you can see."
+    ]
+   },
+   "on_screen": [
+    {
+     "text": "Up to 72-hour hydration*",
+     "start": 0,
+     "end": 0,
+     "role": "claim",
+     "claim_id": "C01"
+    },
+    {
+     "text": "*Instrumental test, 32 participants, 2026.",
+     "start": 0,
+     "end": 0,
+     "role": "qualifier",
+     "claim_id": "C01"
+    },
+    {
+     "text": "Dermatologist tested",
+     "start": 0,
+     "end": 0,
+     "role": "chip",
+     "claim_id": "C02"
+    },
+    {
+     "text": "Hydration you can see.",
+     "start": 0,
+     "end": 0,
+     "role": "tagline"
+    }
+   ],
+   "claims_used": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C06"
+   ]
+  },
+  {
+   "asset_id": "S11",
+   "type": "static",
+   "format": "1:1",
+   "duration": null,
+   "language": "en",
+   "media": "05_Master_Campaign/solvane_master_static_1x1.png",
+   "fields": {
+    "hook": "",
+    "headline": "Sensitive skin that still feels thirsty?",
+    "cta": "Shop now",
+    "caption": "Meet HydraVeil™ Serum: fragrance-free hydration for sensitive skin.",
+    "vo_lines": []
+   },
+   "on_screen": [
+    {
+     "text": "NEW",
+     "start": 0,
+     "end": 0,
+     "role": "eyebrow"
+    },
+    {
+     "text": "Sensitive skin that still feels thirsty?",
+     "start": 0,
+     "end": 0,
+     "role": "headline"
+    },
+    {
+     "text": "HydraVeil™ Serum with 2% niacinamide",
+     "start": 0,
+     "end": 0,
+     "role": "product"
+    },
+    {
+     "text": "Up to 72-hour hydration*",
+     "start": 0,
+     "end": 0,
+     "role": "claim",
+     "claim_id": "C01"
+    },
+    {
+     "text": "Dermatologist tested",
+     "start": 0,
+     "end": 0,
+     "role": "chip",
+     "claim_id": "C02"
+    },
+    {
+     "text": "Fragrance-free",
+     "start": 0,
+     "end": 0,
+     "role": "chip",
+     "claim_id": "C03"
+    },
+    {
+     "text": "Vegan formula",
+     "start": 0,
+     "end": 0,
+     "role": "chip",
+     "claim_id": "C05"
+    },
+    {
+     "text": "Shop now",
+     "start": 0,
+     "end": 0,
+     "role": "cta"
+    },
+    {
+     "text": "Hydration you can see.",
+     "start": 0,
+     "end": 0,
+     "role": "tagline"
+    },
+    {
+     "text": "*Instrumental test, 32 participants, 2026.",
+     "start": 0,
+     "end": 0,
+     "role": "qualifier",
+     "claim_id": "C01"
+    }
+   ],
+   "claims_used": [
+    "C01",
+    "C02",
+    "C03",
+    "C05",
+    "C06"
+   ]
+  },
+  {
+   "asset_id": "S45",
+   "type": "static",
+   "format": "4:5",
+   "duration": null,
+   "language": "en",
+   "media": "05_Master_Campaign/solvane_master_static_4x5.png",
+   "fields": {
+    "hook": "",
+    "headline": "Sensitive skin that still feels thirsty?",
+    "cta": "Shop now",
+    "caption": "Meet HydraVeil™ Serum: fragrance-free hydration for sensitive skin.",
+    "vo_lines": []
+   },
+   "on_screen": [
+    {
+     "text": "NEW",
+     "start": 0,
+     "end": 0,
+     "role": "eyebrow"
+    },
+    {
+     "text": "Sensitive skin that still feels thirsty?",
+     "start": 0,
+     "end": 0,
+     "role": "headline"
+    },
+    {
+     "text": "HydraVeil™ Serum with 2% niacinamide",
+     "start": 0,
+     "end": 0,
+     "role": "product"
+    },
+    {
+     "text": "Up to 72-hour hydration*",
+     "start": 0,
+     "end": 0,
+     "role": "claim",
+     "claim_id": "C01"
+    },
+    {
+     "text": "Dermatologist tested",
+     "start": 0,
+     "end": 0,
+     "role": "chip",
+     "claim_id": "C02"
+    },
+    {
+     "text": "Fragrance-free",
+     "start": 0,
+     "end": 0,
+     "role": "chip",
+     "claim_id": "C03"
+    },
+    {
+     "text": "Vegan formula",
+     "start": 0,
+     "end": 0,
+     "role": "chip",
+     "claim_id": "C05"
+    },
+    {
+     "text": "Shop now",
+     "start": 0,
+     "end": 0,
+     "role": "cta"
+    },
+    {
+     "text": "Hydration you can see.",
+     "start": 0,
+     "end": 0,
+     "role": "tagline"
+    },
+    {
+     "text": "*Instrumental test, 32 participants, 2026.",
+     "start": 0,
+     "end": 0,
+     "role": "qualifier",
+     "claim_id": "C01"
+    }
+   ],
+   "claims_used": [
+    "C01",
+    "C02",
+    "C03",
+    "C05",
+    "C06"
+   ]
+  },
+  {
+   "asset_id": "S916",
+   "type": "static",
+   "format": "9:16",
+   "duration": null,
+   "language": "en",
+   "media": "05_Master_Campaign/solvane_master_static_9x16.png",
+   "fields": {
+    "hook": "",
+    "headline": "Sensitive skin that still feels thirsty?",
+    "cta": "Shop now",
+    "caption": "Meet HydraVeil™ Serum: fragrance-free hydration for sensitive skin.",
+    "vo_lines": []
+   },
+   "on_screen": [
+    {
+     "text": "NEW",
+     "start": 0,
+     "end": 0,
+     "role": "eyebrow"
+    },
+    {
+     "text": "Sensitive skin that still feels thirsty?",
+     "start": 0,
+     "end": 0,
+     "role": "headline"
+    },
+    {
+     "text": "HydraVeil™ Serum with 2% niacinamide",
+     "start": 0,
+     "end": 0,
+     "role": "product"
+    },
+    {
+     "text": "Up to 72-hour hydration*",
+     "start": 0,
+     "end": 0,
+     "role": "claim",
+     "claim_id": "C01"
+    },
+    {
+     "text": "Dermatologist tested",
+     "start": 0,
+     "end": 0,
+     "role": "chip",
+     "claim_id": "C02"
+    },
+    {
+     "text": "Fragrance-free",
+     "start": 0,
+     "end": 0,
+     "role": "chip",
+     "claim_id": "C03"
+    },
+    {
+     "text": "Vegan formula",
+     "start": 0,
+     "end": 0,
+     "role": "chip",
+     "claim_id": "C05"
+    },
+    {
+     "text": "Shop now",
+     "start": 0,
+     "end": 0,
+     "role": "cta"
+    },
+    {
+     "text": "Hydration you can see.",
+     "start": 0,
+     "end": 0,
+     "role": "tagline"
+    },
+    {
+     "text": "*Instrumental test, 32 participants, 2026.",
+     "start": 0,
+     "end": 0,
+     "role": "qualifier",
+     "claim_id": "C01"
+    }
+   ],
+   "claims_used": [
+    "C01",
+    "C02",
+    "C03",
+    "C05",
+    "C06"
+   ]
+  }
+ ]
+}

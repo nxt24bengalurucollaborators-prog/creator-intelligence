@@ -1,0 +1,9 @@
+{
+ "required_roles": [
+  "brand",
+  "market"
+ ],
+ "legal_required_when": "claim wording changes from approved translation",
+ "release_requires_all_required_roles_approve": true,
+ "max_fix_attempts": 3
+}

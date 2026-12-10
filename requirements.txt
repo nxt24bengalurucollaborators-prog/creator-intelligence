@@ -1,0 +1,11 @@
+streamlit>=1.50
+pandas>=2.0
+boto3>=1.35
+python-dotenv>=1.0
+Pillow>=10.0          # with Raqm text shaping (included in the pip wheels)
+fonttools>=4.40       # font tools for get_fonts.py and glyph fallback
+imageio-ffmpeg>=0.5     # bundles ffmpeg: makes the small preview copies of the master videos
+pytest>=8.0
+fastapi>=0.110        # web server for the Vybe UI (server.py)
+uvicorn>=0.29
+httpx>=0.27           # only for the server tests

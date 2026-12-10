@@ -1,0 +1,219 @@
+{
+ "source": "stub (from Solvane PDFs + brand kit; replace with data_pack/campaign/brand_rules.json)",
+ "mandatories": {
+  "M01": {
+   "element": "product name",
+   "value": "HydraVeil™",
+   "rule": "Never translated, transliterated or restyled; keep ™."
+  },
+  "M02": {
+   "element": "logo end card",
+   "value": "SOLVANE wordmark end card",
+   "rule": "Final 1.5 s of every video; unaltered.",
+   "min_seconds": 1.5
+  },
+  "M03": {
+   "element": "tagline",
+   "value": "Hydration you can see.",
+   "rule": "Use only the approved translation for the market."
+  },
+  "M04": {
+   "element": "claim qualifier",
+   "value": "C01 footnote",
+   "rule": "Whenever C01 appears, its qualifier appears on screen in the market language for >= 2 s.",
+   "min_seconds": 2.0
+  },
+  "M05": {
+   "element": "disclosure",
+   "value": "paid partnership label",
+   "rule": "Market label at the start of the caption and on screen."
+  },
+  "M06": {
+   "element": "claim C02",
+   "value": "Dermatologist tested",
+   "rule": "Must appear in every asset."
+  }
+ },
+ "claims": {
+  "C01": {
+   "en": "Up to 72-hour hydration*",
+   "markets": [
+    "GB",
+    "BR",
+    "AE",
+    "IN",
+    "JP"
+   ],
+   "qualifier": {
+    "en": "*Instrumental test, 32 participants, 2026."
+   }
+  },
+  "C02": {
+   "en": "Dermatologist tested",
+   "markets": [
+    "GB",
+    "BR",
+    "AE",
+    "IN",
+    "JP"
+   ]
+  },
+  "C03": {
+   "en": "Fragrance-free",
+   "markets": [
+    "GB",
+    "BR",
+    "AE",
+    "IN",
+    "JP"
+   ]
+  },
+  "C04": {
+   "en": "Suitable for sensitive skin",
+   "markets": [
+    "GB",
+    "BR",
+    "AE",
+    "IN",
+    "JP"
+   ],
+   "note": "JP qualifier required"
+  },
+  "C05": {
+   "en": "Vegan formula",
+   "markets": [
+    "GB",
+    "BR",
+    "IN"
+   ]
+  },
+  "C06": {
+   "en": "With 2% niacinamide",
+   "markets": [
+    "GB",
+    "BR",
+    "AE",
+    "IN",
+    "JP"
+   ]
+  }
+ },
+ "translations": {
+  "_note": "Approved translations per claim and language are NOT in the PDFs. Fill from brand_rules.json. null = unknown (checker reports cannot_check).",
+  "C01": {
+   "en-GB": "Up to 72-hour hydration*",
+   "en-IN": "Up to 72-hour hydration*",
+   "en-AE": "Up to 72-hour hydration*",
+   "pt-BR": null,
+   "ar-AE": null,
+   "hi-IN": null,
+   "ja-JP": null
+  },
+  "C02": {
+   "en-GB": "Dermatologist tested",
+   "en-IN": "Dermatologist tested",
+   "en-AE": "Dermatologist tested",
+   "pt-BR": null,
+   "ar-AE": null,
+   "hi-IN": null,
+   "ja-JP": null
+  }
+ },
+ "banned_terms": {
+  "all": [
+   "cure",
+   "cures",
+   "heal",
+   "heals",
+   "miracle",
+   "clinically proven",
+   "medical-grade",
+   "100% natural",
+   "whitening",
+   "fairness",
+   "skin lightening",
+   "halal certified",
+   "anti-ageing guaranteed"
+  ],
+  "pt": [
+   "cura",
+   "milagre",
+   "clareamento"
+  ],
+  "hi": [
+   "इलाज",
+   "चमत्कार",
+   "गोरापन",
+   "फेयरनेस"
+  ],
+  "ja": [
+   "治る",
+   "奇跡",
+   "美白保証",
+   "医療用"
+  ],
+  "ar": [
+   "يعالج",
+   "معجزة",
+   "تبييض",
+   "حلال معتمد"
+  ]
+ },
+ "competitors": [
+  "Kesmira",
+  "Orvelle",
+  "Taluno",
+  "Mirashe"
+ ],
+ "labels": {
+  "GB": "#ad",
+  "BR": "#publi",
+  "AE": "#إعلان",
+  "IN": "#ad",
+  "JP": "#PR"
+ },
+ "taglines": {
+  "GB": "Hydration you can see.",
+  "BR": "Hidratação que você vê.",
+  "AE": "ترطيب تراه بعينك.",
+  "IN": "नमी जो दिखती है।",
+  "JP": "見てわかる、うるおい。"
+ },
+ "languages": {
+  "GB": [
+   "en-GB",
+   "cy-GB"
+  ],
+  "BR": [
+   "pt-BR",
+   "en-BR"
+  ],
+  "AE": [
+   "ar-AE",
+   "en-AE"
+  ],
+  "IN": [
+   "en-IN",
+   "hi-IN"
+  ],
+  "JP": [
+   "ja-JP",
+   "en-JP"
+  ]
+ },
+ "creator_counts": {
+  "GB": 5,
+  "BR": 5,
+  "AE": 4,
+  "IN": 5,
+  "JP": 5
+ },
+ "campaign_window": {
+  "start": "2027-02-01",
+  "end": "2027-03-31"
+ },
+ "safe_zone_9x16": {
+  "top_px": 250,
+  "bottom_px": 270
+ }
+}

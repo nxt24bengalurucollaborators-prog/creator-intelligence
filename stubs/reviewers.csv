@@ -1,0 +1,7 @@
+reviewer_id,name,role,market
+R-BR1,Brand Reviewer,brand,ALL
+R-IN1,India Reviewer,market,IN
+R-BR2,Brazil Reviewer,market,BR
+R-JP1,Japan Reviewer,market,JP
+R-AE1,UAE Reviewer,market,AE
+R-LG1,Legal Reviewer,legal,ALL

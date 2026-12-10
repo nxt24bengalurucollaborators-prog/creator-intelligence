@@ -1,0 +1,122 @@
+{
+ "hi-IN": {
+  "C01": {
+   "text": "72 घंटे तक हाइड्रेशन*",
+   "status": "approved",
+   "time": "2026-12-10T21:03:32",
+   "by": "legal reviewer (UI)"
+  },
+  "C02": {
+   "text": "त्वचा विशेषज्ञ द्वारा परीक्षित",
+   "status": "approved",
+   "time": "2026-12-10T21:03:32",
+   "by": "legal reviewer (UI)"
+  },
+  "C03": {
+   "text": "सुगंध-मुक्त",
+   "status": "approved",
+   "time": "2026-12-10T21:03:32",
+   "by": "legal reviewer (UI)"
+  },
+  "C04": {
+   "text": "संवेदनशील त्वचा के लिए उपयुक्त",
+   "status": "approved",
+   "time": "2026-12-10T21:03:32",
+   "by": "legal reviewer (UI)"
+  },
+  "C05": {
+   "text": "वीगन फ़ॉर्मूला",
+   "status": "approved",
+   "time": "2026-12-10T21:03:32",
+   "by": "legal reviewer (UI)"
+  },
+  "C06": {
+   "text": "2% नियासिनमाइड युक्त",
+   "status": "approved",
+   "time": "2026-12-10T21:03:32",
+   "by": "legal reviewer (UI)"
+  },
+  "C01_qualifier": {
+   "text": "*उपकरण-आधारित परीक्षण, 32 प्रतिभागी, 2026।",
+   "status": "approved",
+   "time": "2026-12-10T21:03:32",
+   "by": "legal reviewer (UI)"
+  }
+ },
+ "ja-JP": {
+  "C01": {
+   "text": "最大72時間の保湿*",
+   "status": "approved",
+   "time": "2026-12-10T21:03:38",
+   "by": "legal reviewer (UI)"
+  },
+  "C02": {
+   "text": "皮膚科医によるテスト済み",
+   "status": "approved",
+   "time": "2026-12-10T21:03:38",
+   "by": "legal reviewer (UI)"
+  },
+  "C03": {
+   "text": "無香料",
+   "status": "approved",
+   "time": "2026-12-10T21:03:38",
+   "by": "legal reviewer (UI)"
+  },
+  "C04": {
+   "text": "敏感肌に適しています",
+   "status": "approved",
+   "time": "2026-12-10T21:03:38",
+   "by": "legal reviewer (UI)"
+  },
+  "C06": {
+   "text": "ナイアシンアミド2%配合",
+   "status": "approved",
+   "time": "2026-12-10T21:03:38",
+   "by": "legal reviewer (UI)"
+  },
+  "C01_qualifier": {
+   "text": "*機器測定試験、被験者32名、2026年。",
+   "status": "approved",
+   "time": "2026-12-10T21:03:38",
+   "by": "legal reviewer (UI)"
+  }
+ },
+ "ar-AE": {
+  "C01": {
+   "text": "ترطيب حتى 72 ساعة*",
+   "status": "approved",
+   "time": "2026-12-10T21:03:26",
+   "by": "legal reviewer (UI)"
+  },
+  "C02": {
+   "text": "تم اختباره من قِبل أطباء الأمراض الجلدية",
+   "status": "approved",
+   "time": "2026-12-10T21:03:26",
+   "by": "legal reviewer (UI)"
+  },
+  "C03": {
+   "text": "خالٍ من العطور",
+   "status": "approved",
+   "time": "2026-12-10T21:03:26",
+   "by": "legal reviewer (UI)"
+  },
+  "C04": {
+   "text": "مناسب للبشرة الحساسة",
+   "status": "approved",
+   "time": "2026-12-10T21:03:26",
+   "by": "legal reviewer (UI)"
+  },
+  "C06": {
+   "text": "مع 2% نياسيناميد",
+   "status": "approved",
+   "time": "2026-12-10T21:03:26",
+   "by": "legal reviewer (UI)"
+  },
+  "C01_qualifier": {
+   "text": "*اختبار بالأجهزة، 32 مشاركًا، 2026.",
+   "status": "approved",
+   "time": "2026-12-10T21:03:26",
+   "by": "legal reviewer (UI)"
+  }
+ }
+}
